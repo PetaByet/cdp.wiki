@@ -9,3 +9,4 @@ This is the to-do list for upcoming CDP.me features (in no particular order).
 * Access Logs
 * Backup Logs
 * 2 Factor Authentication
+* Pagination
