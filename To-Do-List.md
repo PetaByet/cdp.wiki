@@ -10,4 +10,4 @@ This is the to-do list for upcoming CDP.me features (in no particular order).
 * Backup Logs
 * 2 Factor Authentication
 * Pagination
-* <s>Mcrypt</s> OpenSSL AES Encryption
+* Mcrypt / OpenSSL AES Encryption
