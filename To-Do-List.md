@@ -8,3 +8,5 @@ This is the to-do list for upcoming CDP.me features (in no particular order).
 * 2 Factor Authentication
 * Pagination
 * Mcrypt / OpenSSL AES Encryption
+* SMTP Emails
+* Logs sent as email attachments
