@@ -13,6 +13,6 @@ In case the automatic installer does not support your OS/Package Manager or you 
 <li>Move CDP.me to your web server's document root</li>
 <li>Update config.php with the document root, and any other changes that you would like to make</li>
 <li>Create a directory to store backups <code>mkdir files && chmod -R 777 files</code></li>
-<li>Set database permissions <code>chmod -R 777 includes/*.json</code></li>
+<li>Set database permissions <code>chmod -R 777 db/*.json</code></li>
 <li>Restrict file access<ul><li>For Apache: <code>mv htaccess.txt .htaccess</code></li><li>For other web servers: Make sure you block .json and .tar.gz files from the public.</li></ul>IP restrictions are also highly recommended.</li>
 </ol>
